@@ -67,13 +67,9 @@ leest. Ze vind het wel lekker dat het de tekst in blokken is opgedeeld, niet in 
 
 ## Test 3: Font & sizes
 
-Welke grootte en font is het beste voor Darice om te lezen?
-grootte 22px interlinie 33px met een Roboto font, zodat het makkelijker te
-lezen is in ieder geval sans-serif
-Fijn dat je zelf mag instellen. want ook bij zetten dark mode. s'avonds lezen is
-prettiger.
-Zodat je met een ereader ook anders kan instellen.
-Text lengte
+Grootte 22px en interlinie 33px met een Roboto font vind ze het fijnst lezen. Ze vind sans fonts ook makkelijker lezen dan sans-serif. Ze vind het een goed idee dat je zelf de tekst grootte en de interlinie mag instellen. Verder heeft ze de suggestie om een dark mode toe te voegen. Voor s'avonds lezen is dat prettiger. Zodat je met een e-reader ook anders kan instellen.
+
+## Test 4: Tekst lengte
 65 ch is het prettigst, voor de breedte van 600px
 Animatie
 Wat vind mevrouw van de emotie in tekst, ze denkt met normale tekst enn
