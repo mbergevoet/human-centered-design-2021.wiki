@@ -71,42 +71,47 @@ Grootte 22px en interlinie 33px met een Roboto font vind ze het fijnst lezen. Ze
 
 ## Test 4: Tekst lengte
 65 ch is het prettigst, voor de breedte van 600px
-Animatie
+
+
+## Animatie
 Wat vind mevrouw van de emotie in tekst, ze denkt met normale tekst enn
 accentueren, gewoon zo laten, zonder animatie, gewoon strak in de tekst
 
-font 1
-Basisschool
+## Test 5: Emotie opwekken met fonts
 
-font 2
-Suske en wiske
+- font 1
+  - Doet haar denken aan basisschool
+- font 2
+  - Doet haar denken aan Suske & Wiske
+- font 3
+  - Roep design bij haar op
+- font 4
+  - Doet haar denken aan critici die jammeren op facebook
+- font 5
+  - Ze moest denken aan een reclame van pindakaas voor kleine kinderen
+- font 6
+  - Ze kan alleen maar denken aan monsterdrank aka monster energy
+- font 7
+  - Ze associeert dit met de krant en nieuws omdat het serif is
+- font 8
+  - Alles in dit font moet je niet serieus nemen
+- font 9
+  - Doet haar denken aan kleurplaten voor kinderen
 
-font 3
-Design
-deze vind ze ook fijn
+Font 3 en 8 vond ze het fijnst lezen.
 
-font 4
-critistanten die jammeren op facebook
+## Test 6: Fonts en tekst grotes om Emotie over te brengen
 
-font 5
-reclame van pindakaas voor kleine kinderen
+het concept van tekst hebben bij een video vond ze goed maar de lettertypes zijn niet goed. Ze zijn te druk en hebben geen toegevoegde waarde. Ze heeft liever dat tekst groter is en andere kleur om er nadruk op te leggen in plaats van een ander font.
 
-font 6
-monsterdrank
+## Concept 1: Emotie meter, met een cirkel die krimpt en groeit en kleur veranderd, om de mood aan te voelen.
 
-font 7
-krant, serif en nieuws
+Ze vond het leuk bedacht maar ze vind het beter om meer met emoticons te doen aan het einde van een zin. 
+Ze stelde voor om eigen emoticons te visualiseren wellicht die helpen bij het begrijpen van emotie bij tekst.
 
-font 8
-moet je niet serieus nemen
-deze vind ze fijn
+## Concept 2: Wat voor interactie zou je fijn vinden als je de transcriptie leest?
 
+Ze vertelt dat podcasts boeken of websites in de tekst zelf
+verwerken in plaats van als boekwerk aan het einde, dat vind ze fijn. Wel zou ze het goed vinden als de cover van een boek wordt getoont met tekst er bij. (footprints, link als text in de transcript).
 
-font 9
-doet denken aan kleurplaten voor kinderen
-
-het concept is goed om tekst te hebben bij een video natuurlijk
-maar de lettertypes zijn niet goed
-groter en andere kleur ipv een ander font
-
-meer emoticons met een tekst er bij voor het eerste concept
+Ook merkt ze op dat het fijn is om in transcripts pauses of versprekingen te laten staan. Dat geeft haar het gevoel dat niet iedereen perfect is en laat het menselijke doorschijnen. Omdat ze al zo lang doof is en voornamelijk leest is ze soms vergeten dat mensen ook fouten maken tijdens het praten en niet precies in correcte zinnen praten.
