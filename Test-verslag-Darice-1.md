@@ -1,0 +1,121 @@
+# Over Darice
+
+Darice is 39 jaar oud, ze is nu doof maar dat is ze niet altijd geweest. Ze was vroeger al slecht horend en ze moest ook al gehoorapparaten dragen. De slechthorendheid werd als maar slechter door de jaren heen. Ze heeft nooit speciaal onderwijs gevolgd maar ze zorgde altijd dat ze vooraan in de klas ging zitten. Toen ze 19 jaar was is ze voor studie naar Nederland gekomen van uit Aruba. Ook daar had zo nog niet erg veel last van haar slechthorendheid. Ze is erg proactief met vragen als ze dingen niet kon verstaan en ze studeerde erg veel op zichzelf. Op een gegeven moment werd ze ziek en moest ze medicijnen gebruikte die het gehoor aantastte. Ze is dus later doof geworden toen ze 26 was. Daarom kan ze ook geen gebarentaal en heeft daarom een schrijftolk die voor haar de dingen uittypt die mensen zeggen. Ze is Front-End devoloper en ze kan html, css, php, wordpress, mysql en ze is nu vooral bezig toegankelijkheid en indivdual deisgn. Ze vind het ook belangrijk om te zeggen dat niet niet elk doof persoon het zelfde is en dat ieder een individu is.
+
+# Vragen aan Darice om aannamens uit de weg te gaan
+
+## Welke podcasts luister je?
+
+De meeste Nederlandse podcasts hebben geen transcript, maar die van Vasilis wel. Vele Engelse hebben er wel eenn maar die kijkt ze niet
+want die zijn niet heel interessant, dus kijkt elke 1 a 2 weken. Een bekende schrijver heeft een podcast met gasten, die kijkt ze wel. Helaas duurt het
+lang voor de transcript er zijn en daarom moet ze steeds terug gaan en kijken of die er al is. Ze moet wel invested in de gastspreker anders verliest ze de interesse. Een reeks over de verkiezingen met de lijsttrekkers kon ze veel lezen omdat ze dat getranscript had.
+
+## Waar vind je de transcripted podcasts?
+
+Vele vind ze op de websites van de podcasts zelf. want de transcripts staan daar meestal ook.
+Ze vind dat Amerikaanse website veel verder zijn in toegankelijkheid. Daar kan ze transcript terug vinden op algemene website om de transcript te vinden.
+Ze vind de ideale wereld apple music en Spotify met transcript. Dat is de droom. Ze weet nog niet waarom dit nog toegankelijk is. want ze gebruikt het wel. Ze gebruikt Android voor live transcript en een android feature maar dat werkt niet altijd. De app heet 'live transcribe' en die gebruikt ze op haar Oppo Reno Android telefoon. Als ze video's afspeelt met de live transcribe werkt dat alleen met de Google Pixel.
+
+## Welke devices gebruik je?
+
+- Oppo Reno
+- Apple iPad
+- Macbook pro
+
+Ze heeft ook twee externe schermen met daar op een eigen applicatie en server waarmee ze communiceert met de schrijftolk. 
+
+## Waar lees je podcasts op?
+
+Macbook en Oppo. Ze is niet iemand die flexibel is dus niet altijd macbook maar
+op bank / bed pakt ze de telefoon
+
+## Van welke browsers maak je vooral gebruik?
+
+Liefst gebruikt Darice firefox, dagelijkse browser, de rest heeft ze om meete
+testen.
+
+## Gebruik je software om captions te genereren?
+
+Ze onderzoekt wel de mogelijkheden voor vertaal/caption software, maar die zijn vaak nog niet zo ver
+
+## Welke websites of services doen het wel al goed voor doven?
+
+Netflix doet het al heel goed met series. Helaas zijn er niet altijd Nederlandse ondertiteling beschikbaar. TED talks vind ze ook goed. Die ondertitelen ook al veel. Dus die twee websites bezoekt ze vaak.
+
+## Hoe leest of kijkt ze het nieuws?
+
+Ze leest voornamelijk haar nieuws, ze heeft geen tv en leest liever liveblogs als er live uitzendingen aan de gang zijn zoals de persconferentie met Rutte in deze corona tijd. Ze leest het liefst op verschillende nieuws websites. Ze is namelijk bang dat één website te subjectief is. Ook moet ze maar vertrouwen op anderen dat ze de dingen goed vertalen of overbrengen in de transcripts.
+
+## 
+- Emotie is lastig over te brengen met captions
+- Ze is dol op de serie Friends en heeft het ook al gezien toen ze nog wel kon horen, een discussie vond ze op reddit over de laughtrack bij friends, mensen uit het publiek lachen te veel volgens die mensen. Volgens reddit het lachen fake maar zij zegt dat veel grappen ook al grappig zijn ook al hoor je de laughtrack niet
+- Muziek helpt niet bij een film omdat ze die natuurlijk niet kan horen.
+het script moet ook goed zijn om grappen en emotie over te brengen dus daar heeft het veel mee te maken
+en bepaalde regisseurs zijn er beter in dan anderen om die dingen over te brengen
+- Ze gebruikt het liefst firefox
+- Je verandert van smaak (qua films) wanneer je doof wordt
+
+# Testen
+
+## Test 1: Emotie in tekst
+
+Ja zeker, kleuren zijn goed, dat gebeurt ook vaak in transcripts. Daar zijn minimaal 2 sprekers, elke persoon heeft zijn eigen kleur en dat helpt haar om te weten welke spreker wat zegt. Daaraan vind ze ook prettig dat ze het niet letter voor letter hoeft te lezen, want ze scant teksten meer. Met kleur is het makkelijker scannen om te zien wat mensen schrijven. Ook vind ze het voordeel aan transcripten lezen dat ze linkjes direct in de transcript krijgt wat zorgd dat het in de context past en dus meer interactief is. Ze vind accentueren goed voor de overzichtelijkheid.
+kleur accent in de text, om emotie te simuleren: zijn mensen die transscrube
+met haakjes met een emotie noemen, maar kan ook met emoticon, maar hier is
+geen api, maar zou wel tof zijn, maar is niet vaak te zien, dus je moet het
+uitleggen dat je emotions gebruikt om de tonatie te laten zien.
+
+## Test 2: Spreker visualisatie
+
+Ze vind het een goed idee als je op knop drukt om meer info en een foto te laten zien van een bepaalde spreker. Dat geeft meer context dan alleen de naam. Zonder de foto's tussen de tekst vind ze. Foto's lijden af tijdens het lezen. en ze wil niet naar iemand staren als ze
+leest. Ze vind het wel lekker dat het de tekst in blokken is opgedeeld, niet in 1 grote blok. Dat is ideaal voor leesbaarheid zegt ze.
+
+## Test 3: Font & sizes
+
+Welke grootte en font is het beste voor Darice om te lezen?
+grootte 22px interlinie 33px met een Roboto font, zodat het makkelijker te
+lezen is in ieder geval sans-serif
+Fijn dat je zelf mag instellen. want ook bij zetten dark mode. s'avonds lezen is
+prettiger.
+Zodat je met een ereader ook anders kan instellen.
+Text lengte
+65 ch is het prettigst, voor de breedte van 600px
+Animatie
+Wat vind mevrouw van de emotie in tekst, ze denkt met normale tekst enn
+accentueren, gewoon zo laten, zonder animatie, gewoon strak in de tekst
+
+font 1
+Basisschool
+
+font 2
+Suske en wiske
+
+font 3
+Design
+deze vind ze ook fijn
+
+font 4
+critistanten die jammeren op facebook
+
+font 5
+reclame van pindakaas voor kleine kinderen
+
+font 6
+monsterdrank
+
+font 7
+krant, serif en nieuws
+
+font 8
+moet je niet serieus nemen
+deze vind ze fijn
+
+
+font 9
+doet denken aan kleurplaten voor kinderen
+
+het concept is goed om tekst te hebben bij een video natuurlijk
+maar de lettertypes zijn niet goed
+groter en andere kleur ipv een ander font
+
+meer emoticons met een tekst er bij voor het eerste concept
