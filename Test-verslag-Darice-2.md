@@ -1,12 +1,16 @@
-de tekst bij de personen groter maken
+# Bevindingen van de tests
 
-de emoji zijn goed vind ze. 
-de mejoi moet wel gelijk staan aan de emotie en en asl er meer zijn moet en er meer emojis zijn
+## Podcast concept
+- De tekst bij de info over de personen groter maken
+- De emoji's bij een tekst blokje zijn goed vind ze. 
+  - De emoji's moeten wel gelijk staan aan de emotie en en als er meer emoties zijn moeten er meer emoji's zijn.
 
-alleen kleur is genoeg, 
+alleen kleur is genoeg bij de tekst die verschillende mensen zeggen, 
 de kleuren moeten wel boven aan het scherm fixed blijven sotaan zodat ze de kleuren niet vergeet
 
-Ze vind eht idee goed maar sommige woorden hoeven niet dik omdat ze nie t worden geschreeuwd
+## Captions concept
+
+Ze vind eht idee goed maar sommige woorden hoeven niet dik omdat ze niet worden geschreeuwd
 dus letten op toonverandering en dat anders weergeven
  
 sracasme overbrengen met de captions is heel lastig dus dat wil ze wel weten
