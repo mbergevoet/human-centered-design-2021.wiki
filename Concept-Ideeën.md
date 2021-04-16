@@ -24,3 +24,4 @@ Een interactieve closed caption experience voor de serie Friends
 - Een manier om muziek te visualiseren dat steeds in de achtergrond speelt, equilizer, beeld laten trillen.
 - Goed omschrijven wat voor geluiden er allemaal te horen zijn die geen muziek of dialoog zijn.
 - Namen en kleuren zetten bij wie welke zin zegt.
+- Ontwerp iets lelijks als geluid onaangenaam is.
