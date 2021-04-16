@@ -17,3 +17,10 @@ Een podcast tool die aan het begin van het transcript de gezichten laat zien van
 # Volledig concept 2
 
 Een interactieve closed caption experience voor de serie Friends
+
+# Random ideeën
+
+- Hoe sarcasme over brengen. cursief gedrukte tekst of een kleur geven.
+- Een manier om muziek te visualiseren dat steeds in de achtergrond speelt, equilizer, beeld laten trillen.
+- Goed omschrijven wat voor geluiden er allemaal te horen zijn die geen muziek of dialoog zijn.
+- Namen en kleuren zetten bij wie welke zin zegt.
