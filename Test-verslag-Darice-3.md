@@ -20,7 +20,7 @@ Voor het tweede fragment heb ik de plaatsing van de geluidsomschrijving naar rec
 
 Ze vind de positionering beter dan de vorige omdat alles onder aan staat en je niet de hele tijd heen en weer hoeft. Wel vind ze dat de tekst toch echt te groot is en ze haar hoofd moet draaien om van de ene kant naar de andere kant van het scherm te lezen. Het is makkelijker lezen als de tekst kleiner is
 
-#Fragment 3
+# Fragment 3
 
 Voor het derde fragment heb ik de ondertitels laten samenlopen met wanneer de woorden worden uitgesproken. Mij leek het makkelijk om mee te lezen op die manier omdat ik ooit ergens heb gelezen dat mensen in staat zijn sneller te lezen als ze woorden voor zich verschijnen.
 
