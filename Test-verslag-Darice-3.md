@@ -31,4 +31,5 @@ Dus voor de verbeterde versie zal ik dit niet meer doen.
 
 # Wat me op viel uit andere testen
 
-Darice: "Less is more"
+- Emoji's in captions werkt soms wel en soms niet, afhangend van de situatie
+- Darice: "Less is more"
